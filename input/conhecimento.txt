@@ -1,0 +1,4 @@
+Inteligência Artificial é um campo da ciência da computação que busca criar sistemas capazes de executar tarefas que normalmente exigem inteligência humana.
+Embeddings são representações numéricas de texto que permitem comparar similaridade entre palavras, frases ou documentos.
+Busca vetorial é uma técnica utilizada para encontrar conteúdos semanticamente semelhantes dentro de grandes bases de dados.
+Modelos de linguagem como os LLMs podem utilizar embeddings para responder perguntas com base em documentos específicos.
